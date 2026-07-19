@@ -1,5 +1,0 @@
-{
-  "framework": "nextjs",
-  "installCommand": "pnpm install --dir sporton-session1",
-  "buildCommand": "pnpm --dir sporton-session1 build"
-}
